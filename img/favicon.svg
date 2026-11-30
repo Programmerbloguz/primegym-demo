@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="14" fill="#0B0B0C"/>
+  <g transform="translate(6 3) scale(.9)">
+    <defs>
+      <mask id="cut">
+        <rect width="120" height="120" fill="#fff"/>
+        <path d="M4 103 58 76v13L4 116Z" fill="#000"/>
+      </mask>
+    </defs>
+    <path mask="url(#cut)" fill="#F3F1ED" fill-rule="evenodd" d="M30 12h46l18 18v28L76 76H54v32H30Zm24 20v24h16l6-6V38l-6-6Z"/>
+    <path d="M10 104 64 77v6L10 110Z" fill="#C5A467"/>
+  </g>
+</svg>
